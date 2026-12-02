@@ -1,0 +1,11 @@
+[Unit]
+Description=Dynamic Dock - mise à jour horaire du dock
+Documentation=https://github.com/elidpremier/dynamic-dock
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

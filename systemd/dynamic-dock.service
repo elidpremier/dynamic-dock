@@ -1,0 +1,12 @@
+[Unit]
+Description=Dynamic Dock - met à jour le dock GNOME/KDE selon l'usage réel
+Documentation=https://github.com/elidpremier/dynamic-dock
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/dynamic-dock
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=300
